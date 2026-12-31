@@ -1,38 +1,58 @@
+
 <!DOCTYPE html>
-<html lamg="en">
-  <head>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-      content="width-device-width,
-      initial-scale=1.0">
-    <title>Projects | Fariya Asif</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Fariya Asif</title>
+    <meta name="description" content="Explore projects by Fariya Asif.">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
-  </head>
-  <body>
-    <header>
+</head>
+<body>
+
+<header>
     <nav class="navbar">
         <a href="index.html" class="logo">F</a>
-
-        <button class="menu-toggle"
-            aria-label="Toggle navigation"
-            aria-expanded="false">
-            ☰
-        </button>
-
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="projects.html">Projects</a></li>
+            <li><a class="active" href="projects.html">Projects</a></li>
             <li><a href="education.html">Education</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
 </header>
- <h1>My Projects</h1>
 
-    <footer>
+<main class="page-main">
+    <section class="page-heading reveal">
+        <p class="eyebrow">WHAT I'M BUILDING</p>
+        <h1>My <span>Projects</span></h1>
+        <p>Practical work, experiments, and learning in progress.</p>
+    </section>
+
+    <section class="empty-projects reveal">
+        <div class="project-symbol">F</div>
+        <h2>Projects are in progress</h2>
+        <p>
+            I'm working on developing my skills and creating projects.
+            Completed work will be added here with its details and source code.
+        </p>
+        <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+    </section>
+</main>
+
+<footer>
+    <a href="index.html" class="logo">F</a>
     <p>© 2026 Fariya Asif. All rights reserved.</p>
+    <div class="social-links">
+        <a href="YOUR_GITHUB_URL" target="_blank" rel="noopener">GitHub</a>
+        <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="YOUR_MEDIUM_URL" target="_blank" rel="noopener">Medium</a>
+        <a href="YOUR_X_URL" target="_blank" rel="noopener">X</a>
+    </div>
 </footer>
-  </body>
+<button id="back-to-top" aria-label="Back to top">↑</button>
+</body>
 </html>
