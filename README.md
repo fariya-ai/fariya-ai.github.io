@@ -23,7 +23,6 @@ programming, and the field of Artificial Intelligence.
 - JavaScript
 - GitHub Pages
 
-## Social Profiles
 
 ## Connect With Me
 
