@@ -121,7 +121,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const subject = formData.get("subject");
             const message = formData.get("message");
 
-            const recipient = "YOUR_PUBLIC_EMAIL";
+            const recipient = "fariyaasifrajput@gmail.com";
 
             const body =
                 "Name: " + name + "\n" +
