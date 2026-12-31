@@ -25,10 +25,12 @@ programming, and the field of Artificial Intelligence.
 
 ## Social Profiles
 
-- GitHub: YOUR_GITHUB_URL
-- LinkedIn: YOUR_LINKEDIN_URL
-- Medium: YOUR_MEDIUM_URL
-- X: YOUR_X_URL
+## Connect With Me
+
+- GitHub: https://github.com/fariya-ai
+- LinkedIn: https://www.linkedin.com/in/fariya-asif/
+- Medium: https://medium.com/@fariyaasifrajput
+- X (Twitter): https://x.com/fariya_ai
 
 ## Website
 
